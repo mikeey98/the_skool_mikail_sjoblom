@@ -1,4 +1,5 @@
 *.duckdb
 *.wal
 .env
+.venv
 .DS_Store

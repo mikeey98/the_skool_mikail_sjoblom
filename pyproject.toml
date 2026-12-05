@@ -1,0 +1,15 @@
+[project]
+name = "the-skool"
+version = "0.1.0"
+description = "Project for the database course"
+readme = "README.md"
+authors = [
+    { name = "Mikail Sjöblom" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+]
