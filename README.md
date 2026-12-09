@@ -31,9 +31,9 @@ duckdb the_skool.duckdb < sql/exercise_0.sql   # läser in Tabell 3
 
 ### Uppgift 1. EDA
 
-Jag utforkade datan och besvarade grundläggande frågor om ansökningarna. Det viktigaste för The Skool är att Data/IT-utbildningarna är 75% platsbundna och 25% distans. 
+Jag utforskade datan och besvarade grundläggande frågor om ansökningarna. Fråga a och b visar att Data/IT har 220 ansökningar, tredje flest, men bara 31 beviljade. Det är lägst bland de stora områdena, och därför valde jag att undersöka Data/IT vidare i uppgift 2.
 
-Under arbetet upptäckte jag också att 'Flera kommuner' inte är ett riktigt län. Jag exkluderar därför det i frågan om topp 5 län och löser sedan problemet i uppgift 3. I fråga I om utbildningar som innehåller ordet AI gav LIKE '%AI%' 48 ansökningar och 38 unika namn. ILIKE gav falska träffar, eftersom Sustainability och Chain innehåller "ai".
+Under arbetet upptäckte jag också att 'Flera kommuner' inte är ett riktigt län. Jag exkluderade därför det i frågan om topp 5 län och löser sedan problemet i uppgift 3. I fråga I om utbildningar som innehåller ordet AI gav LIKE '%AI%' 48 ansökningar och 38 unika namn. ILIKE gav falska träffar, eftersom Sustainability och Chain innehåller "ai".
 
 <img src="images/image_1.png" alt="Uppgift 1" width="600">
 
